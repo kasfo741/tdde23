@@ -1,0 +1,5 @@
+Type och Value error för 'pixel_constraint' för att in datan ska vara tupplar och ValueError för att det fanns inget bättre när det handlade om antal element i en tuppel.
+
+IndexError för 'generator_from_image' för att det handlar om att indexen är dåliga.
+
+RuntimeError för 'combine_images' för att det är generellt och sammanfattande.
